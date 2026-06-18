@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
-import { Linkedin, Twitter, Youtube, Mail, ArrowUpRight } from "lucide-react";
+import { Linkedin, Instagram, Youtube, Mail, ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { NAV, SITE, SERVICES, PRODUCTS } from "@/lib/site";
 
-const iconMap = { linkedin: Linkedin, twitter: Twitter, youtube: Youtube, mail: Mail };
+const iconMap = { linkedin: Linkedin, instagram: Instagram, youtube: Youtube, mail: Mail };
 
 export default function Footer() {
   return (

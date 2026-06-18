@@ -30,8 +30,8 @@ export default function ContactPage() {
               <a href={`mailto:${SITE.email}`} className="flex items-center gap-3 link-underline" data-testid="contact-email-link">
                 <Mail className="h-4 w-4" /> {SITE.email}
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 link-underline" data-testid="contact-linkedin-link">
-                <Linkedin className="h-4 w-4" /> linkedin.com/in/juan-firmansyah
+              <a href="https://www.linkedin.com/in/juanfirmansyah1/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 link-underline" data-testid="contact-linkedin-link">
+                <Linkedin className="h-4 w-4" /> linkedin.com/in/juanfirmansyah1
               </a>
               <div className="flex items-center gap-3 text-muted-foreground">
                 <MapPin className="h-4 w-4" /> {SITE.location}

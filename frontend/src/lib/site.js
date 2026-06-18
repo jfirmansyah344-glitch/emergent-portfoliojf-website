@@ -5,15 +5,15 @@ export const SITE = {
   title: "Commercial Growth & Business Development Leader",
   shortTitle: "Revenue Leader · GTM Architect",
   location: "Jakarta, Indonesia · Available Remote",
-  email: "hello@juanfirmansyah.com",
+  email: "jfirmansyah344@gmail.com",
   initials: "JF",
   description:
     "Executive leader with 10+ years architecting commercial growth, GTM strategy, and revenue systems across FMCG, Healthcare, HRTech, Social Enterprise, and Professional Services.",
   social: [
-    { label: "LinkedIn", href: "https://linkedin.com", icon: "linkedin" },
-    { label: "X / Twitter", href: "https://twitter.com", icon: "twitter" },
-    { label: "YouTube", href: "https://youtube.com", icon: "youtube" },
-    { label: "Email", href: "mailto:hello@juanfirmansyah.com", icon: "mail" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/in/juanfirmansyah1/", icon: "linkedin" },
+    { label: "Instagram", href: "https://www.instagram.com/kepikiran.pas.malam/", icon: "instagram" },
+    { label: "YouTube", href: "https://www.youtube.com/watch?v=qdYYtJZh1-w", icon: "youtube" },
+    { label: "Email", href: "mailto:jfirmansyah344@gmail.com", icon: "mail" },
   ],
   portrait:
     "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxleGVjdXRpdmUlMjBwb3J0cmFpdCUyMG1hbiUyMHN1aXR8ZW58MHx8fHwxNzgxODA5NjQ4fDA&ixlib=rb-4.1.0&q=85",
@@ -238,7 +238,7 @@ export const INSIGHTS = [
     category: "GTM Strategy",
     cover:
       "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
-    youtubeId: "ysz5S6PUM-U",
+    youtubeId: "qdYYtJZh1-w",
     body: [
       "When sellers miss quota, founders usually look at the rep. The truer answer is almost always upstream: the Ideal Customer Profile is too broad, too aspirational, or too implicit.",
       "A sharp ICP gives you compounding leverage. It dictates your message, your channels, your pricing anchor, your hiring profile, and your forecast math. Get it right and almost every downstream system becomes simpler.",
@@ -255,7 +255,7 @@ export const INSIGHTS = [
     category: "Revenue Leadership",
     cover:
       "https://images.unsplash.com/photo-1614595737476-42487331b8a1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
-    youtubeId: "9bZkp7q19f0",
+    youtubeId: "qdYYtJZh1-w",
     body: [
       "Cost-plus pricing protects margin. Value-led pricing creates compounding willingness to pay. The first feels safe. The second is how category leaders are built.",
       "Three questions to pressure-test your model: (1) What does the buyer save or earn when our product works? (2) Is our price a small fraction of that outcome? (3) Can we explain it in one sentence to a CFO?",
@@ -271,7 +271,7 @@ export const INSIGHTS = [
     category: "Leadership",
     cover:
       "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmclMjBtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzgxODA5NjYzfDA&ixlib=rb-4.1.0&q=85",
-    youtubeId: "M7lc1UVf-VE",
+    youtubeId: "qdYYtJZh1-w",
     body: [
       "Days 1–30: only listen. Take every customer call you can, every deal review, every QBR. Resist the urge to ship a new playbook before you've earned a perspective.",
       "Days 31–60: write the diagnostic. One page. What's working, what's broken, what's the bet for the next four quarters. Walk it through the founder and the board before you act on it.",
