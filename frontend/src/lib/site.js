@@ -8,7 +8,7 @@ export const SITE = {
   email: "jfirmansyah344@gmail.com",
   initials: "JF",
   description:
-    "Executive leader with 10+ years architecting commercial growth, GTM strategy, and revenue systems across FMCG, Healthcare, HRTech, Social Enterprise, and Professional Services.",
+    "Business Development & B2B sales leader with 10+ years across FMCG (PT Kapal Api), Social Enterprise (Du Anyam, Krealogi), Employee Health & Wellness (Naluri, GorryWell), and HRTech (SEEK · Jobstreet).",
   social: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/juanfirmansyah1/", icon: "linkedin" },
     { label: "Instagram", href: "https://www.instagram.com/kepikiran.pas.malam/", icon: "instagram" },
@@ -283,51 +283,52 @@ export const INSIGHTS = [
 export const RECOMMENDATIONS = {
   "Strategic Visionary": [
     {
-      name: "Anika Sharma",
-      role: "CEO, Northwind HealthTech",
+      name: "Fauzan Raudatul Hayat",
+      role: "Head of National Operation at SEEK",
       quote:
-        "Juan walked into a noisy commercial org and within a quarter had us pointed at one ICP, one motion, and one number. The clarity itself was worth the engagement.",
+        "Juan is one of the most adaptable talents I have had the opportunity to lead at SEEK. He consistently demonstrated strong ownership, commercial acumen, and the ability to excel across diverse customer-facing and business development roles. Juan quickly earned trust by delivering results across multiple commercial functions while maintaining a strong focus on customer outcomes. He learns quickly, executes with discipline, and consistently steps up when challenges arise. I am confident that Juan will continue to make a meaningful impact and succeed in increasingly larger leadership responsibilities throughout his career.",
     },
     {
-      name: "Marcus Tan",
-      role: "Founder, Lumen FMCG",
+      name: "Azalea Ayuningtyas",
+      role: "Co-Founder & CEO at Du Anyam",
       quote:
-        "He sees three moves ahead. We rebuilt the entire commercial system on his diagnostic and grew 70% the year after.",
+        "As our very first Business Development team that was promoted to managerial position, Juan has significantly contributed to building our B2B Corporate business segment. Despite limited resources, Juan showed his resilience and eagerness to take on challenges to grow together with our company. Juan is also willing to support initiatives outside his day-to-day task and has genuine passion in creating positive impact to the community.",
     },
   ],
   "Growth Architect": [
     {
-      name: "Priya Nair",
-      role: "GM, APAC, Helix HRTech",
+      name: "Hafidz Alhadi Luqmana",
+      role: "Chief Executive Officer — Indonesia at Naluri",
       quote:
-        "Juan designed a partner channel from scratch that now contributes a third of our new ARR. The economics he set still hold three years later.",
+        "Juan spent a year on our BD team at Naluri, and it was a pleasure working alongside him. He tackled everything from sourcing leads to fine-tuning our outreach with genuine curiosity and steady effort. What I appreciated most was his willingness to lend a hand: whether it was brainstorming ideas, sharing feedback, or just being there to listen, Juan was always ready to support the team. His openness to learning and collaborative spirit made projects smoother and more enjoyable. I'm sure he'll bring the same dedication and teamwork to whatever comes next.",
     },
     {
-      name: "Daniel Reyes",
-      role: "VP Sales, Cortex Clinical",
+      name: "Davit Manallu",
+      role: "Partnership Manager at Krealogi",
       quote:
-        "Our pipeline coverage went from 1.2x to 3.4x under his operating cadence. He turns vague ambition into measurable systems.",
+        "Juan consistently demonstrates exceptional sales performance through his strategic mindset, strong work ethic, and unwavering dedication to exceeding targets. He is always willing to put in the extra effort to help the team achieve its goals and deliver outstanding results.",
     },
   ],
   "Operational Master": [
     {
-      name: "Sofia Lim",
-      role: "COO, Vantage Professional Services",
+      name: "Soni Dharmawan",
+      role: "Commercial Director for Indonesia at Naluri",
       quote:
-        "Juan is the rare exec who can sit in the boardroom in the morning and rewrite a sales process with the team in the afternoon. He executes.",
+        "Juan is an individual who is willing to go beyond normal process. Caring not only for the job itself but beyond.",
     },
     {
-      name: "Rahul Mehta",
-      role: "Founder, Brightline Social Enterprise",
+      name: "Anthony Ryan Pantoni",
+      role: "Business Development Manager at Naluri",
       quote:
-        "He built our operating rhythm — weekly forecast, monthly QBR, quarterly board pack. We finally know our business in real time.",
+        "Juan is a great colleague and an even better friend. His joy in work is extremely contagious; and his positive attitude in most situations allowed him to excel in his work and boost the team's performance. To have worked with Juan, I believe that his greatest strength is his accountability and proactiveness. His perseverance in all situations allowed him to be extremely dependable.",
     },
   ],
 };
 
 export const TIMELINE = [
-  { year: "2022 — Now", role: "Independent Commercial Advisor & Fractional CGO", org: "Multiple scale-ups, APAC + EMEA" },
-  { year: "2019 — 2022", role: "Commercial Director", org: "Cortex Clinical (Healthcare B2B SaaS)" },
-  { year: "2016 — 2019", role: "Head of Channel Partnerships", org: "Helix HRTech" },
-  { year: "2013 — 2016", role: "Senior Commercial Manager", org: "Lumen FMCG · Consumer Goods" },
+  { year: "2025 — Now", role: "Business Development Specialist · Operations & Acquisition Lead", org: "GorryWell · Jobstreet by SEEK · Jobstreet Express (SEEK group), Jakarta" },
+  { year: "2024 — 2025", role: "Senior Business Development Associate", org: "Naluri — Employee Health & Wellness, Jakarta" },
+  { year: "2023 — 2024", role: "Business Development Consultant", org: "Krealogi (MSME enablement, by Du Anyam), Jakarta" },
+  { year: "2018 — 2023", role: "Business Development Officer → Coordinator → Manager → Specialist", org: "Du Anyam (Social Enterprise · Indonesia), Jakarta" },
+  { year: "2015 — 2017", role: "Sales & Marketing Trainee → Assistant Brand Manager", org: "PT Kapal Api Global (FMCG · Consumer Goods), Jakarta" },
 ];
