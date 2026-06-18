@@ -58,34 +58,37 @@ export const INDUSTRIES = [
 
 export const CASE_STUDIES = [
   {
-    id: "fmcg-portfolio-relaunch",
-    title: "Relaunching a stagnating FMCG portfolio",
-    industry: "FMCG · Consumer Goods",
-    year: "2023",
+    id: "jobstreet-seek-operations",
+    title: "Scaling Operations & Performance at Jobstreet by SEEK",
+    industry: "HRTech · SEEK Group",
+    year: "2025 — 2026",
     cover:
-      "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
+      "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmclMjBtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzgxODA5NjYzfDA&ixlib=rb-4.1.0&q=85",
     snapshot: {
-      role: "Head of Commercial Growth",
-      scope: "8-person commercial team · 6 distributor regions · 3 SKUs",
-      kpis: ["Sales volume", "Net revenue", "Channel coverage"],
+      role: "Assistant Operations Manager",
+      scope:
+        "Orchestrating complex operational workflows and driving high-impact team performance in a high-growth environment.",
+      kpis: [
+        "Lead generation volume",
+        "End-to-end acquisition efficiency",
+        "Operational output per agent",
+      ],
     },
     problem:
-      "A heritage FMCG brand was losing 12% volume YoY against agile DTC challengers. Distribution had plateaued, pricing was inconsistent across regions, and retail execution scored below category benchmark.",
+      "The organization aimed to maintain aggressive growth targets in a highly competitive market. We encountered critical bottlenecks in lead conversion efficiency and identified significant variations in performance across acquisition channels, hindering our ability to scale effectively.",
     approach:
-      "Built a three-horizon plan: (1) reset commercial fundamentals — pricing architecture, trade terms, KPI scorecards; (2) re-segment the route-to-market by outlet potential rather than legacy geography; (3) launch a hero SKU to anchor brand perception and pull volume across the line.",
+      "We pivoted from a reactive operational model to a proactive, data-driven acquisition strategy. The core of the transformation was leveraging process standardization and team specialization to eliminate operational friction and unlock latent capacity.",
     execution: [
-      "Rewrote channel playbook with tiered service models and conditional rebates",
-      "Deployed a weekly sell-out dashboard across 6 regions to replace lagging sell-in reports",
-      "Co-designed the new SKU with R&D, packaging and trade marketing in 14-week sprints",
-      "Trained 40+ distributor reps with a new pitch and category-growth narrative",
+      "Pipeline Optimization — refined lead qualification and verification criteria to ensure higher-quality intake and minimize wasted effort.",
+      "Performance Rituals — established structured, data-backed coaching rhythms to lift individual agent productivity and close skill gaps in real time.",
+      "Cross-Functional Alignment — restructured team formations from data scraping to target acquisition, streamlining the customer journey and ensuring seamless hand-offs.",
     ],
     results: [
-      { metric: "+30%", label: "Sales volume (year-on-year)" },
-      { metric: "+18 pts", label: "Numeric distribution in modern trade" },
-      { metric: "50k+", label: "Units sold of the new SKU in 90 days" },
+      { metric: "+61%", label: "Acquisition growth in a single month, via targeted outreach & qualification refinements" },
+      { metric: "+16.3%", label: "Productivity gain through better lead-to-agent ratios and optimized workflows" },
     ],
     takeaway:
-      "Growth doesn't come from a single hero SKU — it comes from a commercial system that turns one win into compounding wins.",
+      "Sustainable, high-velocity growth is not accidental — it is the direct result of a performance-oriented culture anchored by rigorous, scalable operational processes and disciplined, data-backed decision-making.",
   },
   {
     id: "healthcare-gtm-launch",
