@@ -66,7 +66,7 @@
 
 @layer utilities {
     .font-display { font-family: 'Outfit', system-ui, sans-serif; }
-    .container-x { @apply max-w-[1480px] mx-auto px-6 lg:px-16; }
+    .container-x { @apply max-w-7xl mx-auto px-6 lg:px-12; }
     .section-y { @apply py-20 lg:py-32; }
     .hairline { @apply border-b border-border; }
     .eyebrow { @apply text-xs sm:text-sm uppercase tracking-[0.22em] font-semibold text-muted-foreground; }
