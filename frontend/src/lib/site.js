@@ -16,7 +16,7 @@ export const SITE = {
     { label: "Email", href: "mailto:jfirmansyah344@gmail.com", icon: "mail" },
   ],
   portrait:
-    "https://images.unsplash.com/photo-1560250097-0b93528c311a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MDV8MHwxfHNlYXJjaHwxfHxleGVjdXRpdmUlMjBwb3J0cmFpdCUyMG1hbiUyMHN1aXR8ZW58MHx8fHwxNzgxODA5NjQ4fDA&ixlib=rb-4.1.0&q=85",
+    "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/yyyor60g_ini%20oke%20sih%20.jpeg",
   meeting:
     "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmclMjBtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzgxODA5NjYzfDA&ixlib=rb-4.1.0&q=85",
   abstract1:
