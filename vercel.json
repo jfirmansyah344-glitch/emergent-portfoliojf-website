@@ -1,0 +1,9 @@
+{
+  "buildCommand": "cd frontend && yarn install --frozen-lockfile && CI=false yarn build",
+  "outputDirectory": "frontend/build",
+  "installCommand": "echo 'install handled in buildCommand'",
+  "framework": null,
+  "rewrites": [
+    { "source": "/((?!api/).*)", "destination": "/index.html" }
+  ]
+}
