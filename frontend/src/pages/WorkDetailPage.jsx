@@ -59,7 +59,7 @@ export default function WorkDetailPage() {
 
       {/* 2. PROBLEM */}
       <section className="mt-20 grid lg:grid-cols-12 gap-10">
-        <div className="lg:col-span-3"><div className="eyebrow">02 — The problem</div></div>
+        <div className="lg:col-span-3"><div className="eyebrow">02 — The headache</div></div>
         <div className="lg:col-span-9 border-t border-border pt-8">
           <p className="font-display text-2xl sm:text-3xl tracking-tight font-medium text-balance leading-snug">
             {cs.problem}
@@ -69,7 +69,7 @@ export default function WorkDetailPage() {
 
       {/* 3. STRATEGIC APPROACH */}
       <section className="mt-20 grid lg:grid-cols-12 gap-10">
-        <div className="lg:col-span-3"><div className="eyebrow">03 — Strategic approach</div></div>
+        <div className="lg:col-span-3"><div className="eyebrow">03 — The plan</div></div>
         <div className="lg:col-span-9 border-t border-border pt-8">
           <p className="text-lg leading-relaxed">{cs.approach}</p>
         </div>

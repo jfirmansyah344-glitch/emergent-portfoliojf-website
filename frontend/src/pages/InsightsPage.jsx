@@ -10,11 +10,11 @@ export default function InsightsPage() {
         <div className="lg:col-span-8">
           <div className="eyebrow">Blog & video library</div>
           <h1 className="mt-6 font-display text-5xl sm:text-6xl tracking-tighter leading-[0.95] font-medium text-balance">
-            Field notes from the inside of commercial work.
+            Lessons learned from inside the commercial trenches.
           </h1>
           <p className="mt-8 text-lg text-muted-foreground max-w-2xl">
-            Long-form essays on GTM, revenue, leadership, and the operating discipline behind
-            them. Plus recorded talks and coaching sessions for those who learn by watching.
+            Long-form essays on GTM, revenue, BD, and the human work of leading sales teams.
+            Plus recorded talks and coaching sessions for those who learn by watching.
           </p>
         </div>
       </header>

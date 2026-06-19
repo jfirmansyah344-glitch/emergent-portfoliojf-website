@@ -3,12 +3,12 @@
 export const SITE = {
   name: "Juan Firmansyah",
   title: "Commercial Growth & Business Development Leader",
-  shortTitle: "Revenue Leader · GTM Architect",
+  shortTitle: "Growth puzzle solver · BD operator",
   location: "Jakarta, Indonesia · Available Remote",
   email: "jfirmansyah344@gmail.com",
   initials: "JF",
   description:
-    "Business Development & B2B sales leader with 10+ years across FMCG (PT Kapal Api), Social Enterprise (Du Anyam, Krealogi), Employee Health & Wellness (Naluri, GorryWell), and HRTech (SEEK · Jobstreet).",
+    "Business Development & B2B sales guy. 10+ years solving growth puzzles across FMCG (Kapal Api), social enterprise (Du Anyam, Krealogi), employee wellness (Naluri, GorryWell), and HRTech (SEEK · Jobstreet). I get into the trenches, build the system, and walk out with the numbers.",
   social: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/juanfirmansyah1/", icon: "linkedin" },
     { label: "Instagram", href: "https://www.instagram.com/kepikiran.pas.malam/", icon: "instagram" },
@@ -16,7 +16,7 @@ export const SITE = {
     { label: "Email", href: "mailto:jfirmansyah344@gmail.com", icon: "mail" },
   ],
   portrait:
-    "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/yyyor60g_ini%20oke%20sih%20.jpeg",
+    "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/6qmq52xk_Black%20shirt_Juan.png",
   meeting:
     "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmclMjBtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzgxODA5NjYzfDA&ixlib=rb-4.1.0&q=85",
   abstract1:
@@ -36,9 +36,9 @@ export const NAV = [
 ];
 
 export const HERO_HEADLINES = [
-  "Revenue is the outcome.",
-  "Strategy is the engine.",
-  "People build both.",
+  "I build commercial engines",
+  "that actually work.",
+  "No fluff. Just numbers.",
 ];
 
 export const HOME_METRICS = [
@@ -154,88 +154,109 @@ export const CASE_STUDIES = [
 
 export const SERVICES = [
   {
-    id: "fractional-cgo",
-    name: "Fractional Commercial Leadership",
+    id: "sales-strategy-audit",
+    name: "1:1 Sales Strategy Audit",
     summary:
-      "Step in as your Head of Commercial / CGO on a fractional basis to architect GTM, hire the team, and de-risk your next growth stage.",
+      "We sit down. I tear apart your funnel, your ICP, your pitch, your pricing — and hand you back a one-page plan with the three highest-leverage moves to make this quarter.",
     deliverables: [
-      "GTM diagnostic & 100-day plan",
-      "Hiring scorecards & onboarding",
-      "Weekly operating cadence with the founder",
+      "90-minute deep-dive (recorded)",
+      "Written diagnostic + 3 prioritised moves",
+      "Two-week async follow-up",
     ],
-    engagement: "3–6 month engagement · retainer",
+    engagement: "Single sprint · fixed price",
   },
   {
-    id: "gtm-sprint",
-    name: "GTM Strategy Sprint",
+    id: "bd-career-coaching",
+    name: "BD Career Coaching",
     summary:
-      "Six weeks to define your ICP, message, pricing, and sales motion — with a board-ready execution plan and a working dashboard.",
-    deliverables: [
-      "ICP & buying committee map",
-      "Pricing & packaging model",
-      "Pipeline math & target-setting",
-    ],
-    engagement: "6-week fixed-scope sprint",
-  },
-  {
-    id: "exec-coaching",
-    name: "Executive Coaching",
-    summary:
-      "1:1 coaching for founders and commercial leaders navigating the leap from operator to executive.",
+      "For BD/sales folks gunning for the next level — Senior AE → Manager → Head of BD. We sharpen your story, your numbers, and the politics nobody teaches you.",
     deliverables: [
       "Bi-weekly 60-min sessions",
-      "Decision frameworks & async support",
-      "Stakeholder & board-prep work",
+      "Portfolio + LinkedIn rework",
+      "Async support between sessions",
     ],
     engagement: "Quarterly · 6-session minimum",
+  },
+  {
+    id: "high-performance-workshop",
+    name: "High-Performance Workshop",
+    summary:
+      "Half- or full-day workshop for your BD/sales team. Built on the same playbook I use in the trenches — outreach, qualification, objection handling, pipeline math.",
+    deliverables: [
+      "Custom-built to your stage & ICP",
+      "Workbooks + templates for every attendee",
+      "30-day post-workshop check-in",
+    ],
+    engagement: "On-site or remote · half / full day",
+  },
+  {
+    id: "speaking-panelist",
+    name: "Speaking & Panelist",
+    summary:
+      "Keynotes, fireside chats, and panel appearances on B2B sales, GTM in emerging markets, scaling social enterprises, and the very human work of building revenue teams.",
+    deliverables: [
+      "Conference keynotes",
+      "Founder / community panels",
+      "Podcasts & roundtables",
+    ],
+    engagement: "Booking · per engagement",
   },
 ];
 
 export const PRODUCTS = [
   {
-    id: "gtm-playbook",
-    name: "The Executive GTM Playbook",
+    id: "bd-playbook",
+    name: "The BD Playbook",
     type: "E-Book · PDF",
     price: "$79",
     summary:
-      "A 120-page operating manual covering ICP, pricing, sales motion, RevOps cadence and board reporting — every framework I use with my own clients.",
+      "120 pages on building a Business Development engine from scratch — ICP, outreach, pipeline math, deal stages, forecasting. The same playbook I use with my clients.",
     cta: "Buy the playbook",
   },
   {
-    id: "kpi-templates",
-    name: "Commercial KPI Template Kit",
-    type: "Notion + Sheets templates",
-    price: "$49",
+    id: "partnership-toolkit",
+    name: "Strategic Partnership Toolkit",
+    type: "Templates + Frameworks",
+    price: "$69",
     summary:
-      "Pipeline math, forecast model, hiring scorecards, weekly operating review and QBR templates — fully editable.",
-    cta: "Get the kit",
+      "Everything to build, sign and run partnerships: tier framework, MoU template, joint-GTM plan, partner-scorecard, QBR deck.",
+    cta: "Get the toolkit",
   },
   {
-    id: "revenue-masterclass",
-    name: "Revenue Leadership Masterclass",
-    type: "Seminar Recording · 4hr",
-    price: "$199",
+    id: "cold-outreach-mastery",
+    name: "Cold Outreach Mastery",
+    type: "Video Course + Swipe File",
+    price: "$59",
     summary:
-      "Recorded executive seminar on building a predictable revenue engine in early-stage and scale-up environments. Includes Q&A.",
+      "Stop sending bad cold emails. 12 short videos + a 40-template swipe file battle-tested across 5 industries and 3 countries.",
     cta: "Enroll & watch",
   },
   {
-    id: "founder-coaching-guide",
-    name: "Founder-to-Executive Field Guide",
-    type: "E-Book + Worksheets",
+    id: "ultimate-bd-toolkit",
+    name: "Ultimate BD Toolkit",
+    type: "Notion + Sheets bundle",
+    price: "$49",
+    summary:
+      "Pipeline tracker, forecast model, hiring scorecards, weekly operating review, QBR template. Plug and play — built in Notion and Google Sheets.",
+    cta: "Get the kit",
+  },
+  {
+    id: "pitching-slide-templates",
+    name: "Pitching Slide Templates",
+    type: "Keynote + PPTX + Figma",
     price: "$39",
     summary:
-      "The mindset, rituals, and decision frameworks that separate founders who stay operators from those who become real executives.",
-    cta: "Buy the guide",
+      "10 pitch decks I've actually used to close enterprise deals — discovery, proposal, executive briefing, partnership pitch, board update. Fully editable.",
+    cta: "Buy the templates",
   },
 ];
 
 export const INSIGHTS = [
   {
     id: "icp-is-everything",
-    title: "Your ICP is the single most important asset in your company",
+    title: "Lessons learned: your ICP is doing more damage than your sellers",
     excerpt:
-      "Most early-stage commercial problems aren't about messaging, pricing, or sellers — they're about a soft ICP. Here's how to sharpen yours in a week.",
+      "Most early-stage commercial problems aren't messaging, pricing, or rep skill — they're a soft ICP. Here's the one-week exercise I run with every client to sharpen it.",
     date: "Nov 2025",
     readTime: "7 min read",
     category: "GTM Strategy",
@@ -243,16 +264,16 @@ export const INSIGHTS = [
       "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
     youtubeId: "qdYYtJZh1-w",
     body: [
-      "When sellers miss quota, founders usually look at the rep. The truer answer is almost always upstream: the Ideal Customer Profile is too broad, too aspirational, or too implicit.",
+      "When sellers miss quota, founders look at the rep. The truer answer is almost always upstream: the Ideal Customer Profile is too broad, too aspirational, or too implicit.",
       "A sharp ICP gives you compounding leverage. It dictates your message, your channels, your pricing anchor, your hiring profile, and your forecast math. Get it right and almost every downstream system becomes simpler.",
-      "Here's a one-week exercise I run with every client: list your last 20 closed-won deals, score each one on three axes (fit, speed, expansion), and look at the top quartile. That's not your aspiration — that's your real ICP.",
+      "Here's the one-week exercise I run with every client: list your last 20 closed-won deals, score each on three axes (fit, speed, expansion), and look at the top quartile. That's not your aspiration — that's your real ICP.",
     ],
   },
   {
     id: "pricing-is-strategy",
-    title: "Pricing is not a number — it is a strategy",
+    title: "Lessons learned: three pricing mistakes that quietly killed our margin",
     excerpt:
-      "The biggest unlock in most commercial orgs isn't more pipeline. It's a pricing model that aligns to value, not to cost-plus.",
+      "The biggest unlock in most commercial orgs isn't more pipeline — it's a pricing model that aligns to value, not cost-plus. Here's what we got wrong and how we fixed it.",
     date: "Oct 2025",
     readTime: "9 min read",
     category: "Revenue Leadership",
@@ -266,9 +287,9 @@ export const INSIGHTS = [
   },
   {
     id: "first-90-days",
-    title: "The first 90 days of a commercial leader",
+    title: "Lessons learned: my first 90 days as a commercial leader — what I'd do differently",
     excerpt:
-      "A pragmatic operating plan for any new VP/CRO/CGO joining a scale-up. What to listen for, what to change, and what to leave alone.",
+      "A pragmatic playbook for any new BD/Sales/Commercial leader joining a scale-up. What to listen for, what to change, and what to leave the hell alone.",
     date: "Sep 2025",
     readTime: "11 min read",
     category: "Leadership",
@@ -276,7 +297,7 @@ export const INSIGHTS = [
       "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmclMjBtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzgxODA5NjYzfDA&ixlib=rb-4.1.0&q=85",
     youtubeId: "qdYYtJZh1-w",
     body: [
-      "Days 1–30: only listen. Take every customer call you can, every deal review, every QBR. Resist the urge to ship a new playbook before you've earned a perspective.",
+      "Days 1–30: only listen. Every customer call, every deal review, every QBR. Resist the urge to ship a new playbook before you've earned a perspective.",
       "Days 31–60: write the diagnostic. One page. What's working, what's broken, what's the bet for the next four quarters. Walk it through the founder and the board before you act on it.",
       "Days 61–90: ship one visible system change and one visible people change. The team is watching to see if you are an operator or just a strategist.",
     ],

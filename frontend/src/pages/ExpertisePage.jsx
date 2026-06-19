@@ -10,19 +10,19 @@ export default function ExpertisePage() {
         <div className="lg:col-span-8">
           <div className="eyebrow">Services & digital store</div>
           <h1 className="mt-6 font-display text-5xl sm:text-6xl tracking-tighter leading-[0.95] font-medium text-balance">
-            Two ways to work with me. Both designed for executives in motion.
+            Two ways to work with me. Both grounded, both useful.
           </h1>
           <p className="mt-8 text-lg text-muted-foreground max-w-2xl">
-            Engage me directly for fractional leadership, GTM sprints, or executive coaching —
-            or pick up the same frameworks and templates I use with my clients from the digital store.
+            Hire me directly for an audit, coaching, a workshop, or a stage — or grab the same
+            playbooks, templates and decks I actually use in the field from the digital store.
           </p>
         </div>
       </header>
 
       {/* SERVICES */}
       <section className="mt-20 grid gap-6" data-testid="services-grid">
-        <div className="eyebrow">Services</div>
-        <div className="grid md:grid-cols-3 gap-6">
+        <div className="eyebrow">Strategic services — The menu</div>
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {SERVICES.map((s) => (
             <div key={s.id} id={s.id} className="border border-border rounded-lg p-7 bg-card hover:-translate-y-1 hover:shadow-md transition-all" data-testid={`service-card-${s.id}`}>
               <div className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{s.engagement}</div>
@@ -47,17 +47,17 @@ export default function ExpertisePage() {
       <section className="mt-24 border-t border-border pt-16" data-testid="products-section">
         <div className="grid lg:grid-cols-12 gap-10 items-end">
           <div className="lg:col-span-8">
-            <div className="eyebrow">Digital store</div>
+            <div className="eyebrow">Digital assets — Plug & play</div>
             <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium text-balance">
-              The frameworks, templates and seminars I use with my own clients.
+              The playbooks, templates and decks I actually use in the field.
             </h2>
           </div>
           <p className="lg:col-span-4 text-muted-foreground text-sm">
-            Instant access. One-time payment. Built for operators who don't have time to wait.
+            Instant download. One-time payment. Built for operators who'd rather ship than wait.
           </p>
         </div>
 
-        <div className="mt-12 grid md:grid-cols-2 gap-6">
+        <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {PRODUCTS.map((p) => (
             <div key={p.id} id={p.id} className="border border-border rounded-lg p-7 bg-card hover:-translate-y-1 hover:shadow-md transition-all" data-testid={`product-card-${p.id}`}>
               <div className="flex items-start justify-between gap-4">

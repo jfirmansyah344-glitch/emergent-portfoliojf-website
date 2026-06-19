@@ -10,26 +10,28 @@ export default function AboutPage() {
         <div className="lg:col-span-7">
           <div className="eyebrow">About</div>
           <h1 className="mt-6 font-display text-5xl sm:text-6xl tracking-tighter leading-[0.95] font-medium text-balance">
-            A decade of building commercial engines — and the people who run them.
+            10+ years of solving growth puzzles. Five industries. One way of working.
           </h1>
           <div className="mt-10 grid gap-6 text-lg leading-relaxed text-foreground/90 max-w-2xl">
             <p>
-              I'm Juan Firmansyah. For the last ten years, I've operated at the intersection
-              of commercial strategy and execution — building the GTM systems, sales teams,
-              and operating cadences that turn ambition into recurring, predictable revenue.
+              I'm Juan Firmansyah. For the last ten years, I've shown up to commercial
+              problems the same way: get into the trenches, listen hard, then build the
+              system that actually moves the number. Not a deck. Not a framework on a slide.
+              A working engine — pipeline, motion, rituals, the whole thing.
             </p>
             <p>
-              My work spans five industries on purpose: FMCG taught me distribution and
-              volume; Healthcare taught me long cycles and trust; HRTech taught me product-led
-              motion and partnerships; Social Enterprise taught me mission-aligned commercial
-              models; and Professional Services taught me how to package expertise itself
-              into a sellable, scalable offer.
+              I've worked across five industries on purpose — FMCG taught me distribution
+              and volume (PT Kapal Api). Social enterprise taught me how to grow a mission
+              without losing it (Du Anyam, Krealogi). Employee wellness taught me long
+              cycles and trust (Naluri). HRTech taught me speed, scale and operations
+              (SEEK · Jobstreet · GorryWell). Different industries, same puzzle: how do
+              you turn ambition into recurring, predictable revenue?
             </p>
             <p>
-              The thread across all of them is the same: clarity of strategy, discipline of
-              execution, and a genuine belief that revenue is what happens when teams are
-              led well. I'm executive on outcomes — and unapologetically human on the path
-              there.
+              The thread across all of it is the same: I'm sharp on the outcomes,
+              human on the way there. Less rigid corporate playbook. More real moves
+              that ship. If that's the kind of partner you're looking for, we'll probably
+              get along.
             </p>
           </div>
           <div className="mt-10 flex flex-wrap gap-2" data-testid="about-industries">
@@ -70,17 +72,17 @@ export default function AboutPage() {
       <section className="mt-24 border-t border-border pt-16">
         <div className="grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4">
-            <div className="eyebrow">Operating principles</div>
+            <div className="eyebrow">How I work</div>
             <h2 className="mt-4 font-display text-3xl sm:text-4xl tracking-tight font-medium">
-              The four things I refuse to compromise on.
+              Four things I won't compromise on.
             </h2>
           </div>
           <ol className="lg:col-span-8 grid gap-2">
             {[
-              ["01", "Narrow the ICP before you widen the funnel.", "Most commercial problems are diagnosed as funnel problems and solved as targeting problems."],
-              ["02", "Price for the value created, not the cost incurred.", "Cost-plus pricing protects margin; value-led pricing creates category leaders."],
-              ["03", "Build the operating cadence before you build the team.", "Predictable rituals are what turn a group of sellers into a real commercial organisation."],
-              ["04", "Lead the humans, not the dashboard.", "Numbers are the by-product of clarity, trust and standards — not the other way around."],
+              ["01", "Narrow the ICP before widening the funnel.", "Most 'funnel problems' are actually targeting problems wearing a costume."],
+              ["02", "Price for the value you create, not the cost you incurred.", "Cost-plus protects margin. Value-led builds category leaders."],
+              ["03", "Build the operating rhythm before building the team.", "Without weekly rituals, more sellers just means more chaos."],
+              ["04", "Lead the humans, not the dashboard.", "Numbers are a by-product of clarity, trust, and standards — not the other way around."],
             ].map(([n, h, b]) => (
               <li key={n} className="grid md:grid-cols-12 gap-6 py-7 border-t border-border">
                 <div className="md:col-span-1 text-xs uppercase tracking-[0.18em] text-muted-foreground">{n}</div>

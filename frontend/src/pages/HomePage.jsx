@@ -22,9 +22,10 @@ export default function HomePage() {
               ))}
             </h1>
             <p className="mt-8 text-lg text-muted-foreground max-w-xl leading-relaxed">
-              I'm Juan — an executive commercial leader with 10+ years building revenue
-              systems across FMCG, Healthcare, HRTech, Social Enterprise and Professional
-              Services. Confident on the boardroom side. Human on the team side.
+              I'm Juan — a Business Development guy who's spent 10+ years solving
+              growth puzzles across FMCG, social enterprise, employee wellness, and
+              HRTech. I get into the trenches, build the system, and walk out with
+              the numbers. Less corporate playbook. More real moves that ship.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-3">
               <Button asChild size="lg" className="rounded-full px-7" data-testid="hero-hire-cta">
@@ -93,7 +94,7 @@ export default function HomePage() {
           <div>
             <div className="eyebrow">Selected work</div>
             <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium">
-              Three businesses. Three turnarounds.
+              Three growth puzzles. Three real outcomes.
             </h2>
           </div>
           <Link to="/work" className="hidden sm:inline-flex items-center gap-2 text-sm font-medium link-underline" data-testid="home-all-work-link">
@@ -128,9 +129,9 @@ export default function HomePage() {
       <section className="container-x section-y border-t border-border">
         <div className="grid lg:grid-cols-12 gap-10">
           <div className="lg:col-span-4">
-            <div className="eyebrow">Latest insights</div>
+            <div className="eyebrow">Latest lessons</div>
             <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium text-balance">
-              Field notes on building commercial engines.
+              Field notes from the trenches.
             </h2>
             <Button asChild variant="outline" className="mt-6 rounded-full" data-testid="home-insights-cta">
               <Link to="/insights">Read the library</Link>
@@ -160,10 +161,11 @@ export default function HomePage() {
         <div className="border border-border rounded-2xl p-10 lg:p-16 grid lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-8">
             <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium text-balance">
-              Building a commercial engine? Let's talk.
+              Got a growth puzzle? Let's solve it.
             </h2>
             <p className="mt-4 text-muted-foreground max-w-2xl">
-              I take a small number of advisory and executive engagements each year. The first conversation is always free.
+              I take a small number of advisory and executive engagements each year.
+              First conversation is always free, always no-bullshit.
             </p>
           </div>
           <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end">

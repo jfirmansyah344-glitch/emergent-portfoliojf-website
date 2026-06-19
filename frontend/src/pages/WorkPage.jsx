@@ -9,11 +9,11 @@ export default function WorkPage() {
         <div className="lg:col-span-8">
           <div className="eyebrow">Selected work</div>
           <h1 className="mt-6 font-display text-5xl sm:text-6xl tracking-tighter leading-[0.95] font-medium text-balance">
-            A decade of commercial work, told through the wins and the systems behind them.
+            Growth puzzles I've spent a decade solving — and the systems behind every win.
           </h1>
           <p className="mt-8 text-lg text-muted-foreground max-w-2xl">
-            Each case study follows the same structure: snapshot, problem, approach, execution,
-            results, and the lesson I carry forward. No fluff. No vanity.
+            Each case study follows the same structure: the snapshot, the headache, the plan,
+            the execution, the numbers, and the lesson I'm taking forward. Real work, real outcomes.
           </p>
         </div>
       </header>
