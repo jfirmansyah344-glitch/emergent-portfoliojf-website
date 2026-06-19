@@ -1,10 +1,19 @@
 import { Link } from "react-router-dom";
+import { useRef } from "react";
 import Marquee from "react-fast-marquee";
-import { ArrowUpRight, ArrowRight } from "lucide-react";
+import { ArrowUpRight, ArrowRight, ArrowLeft } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SITE, HERO_HEADLINES, HOME_METRICS, INDUSTRIES, CASE_STUDIES, INSIGHTS } from "@/lib/site";
 
 export default function HomePage() {
+  const scrollRef = useRef(null);
+  const scrollBy = (dir) => {
+    const el = scrollRef.current;
+    if (!el) return;
+    const card = el.querySelector("[data-card]");
+    const step = card ? card.offsetWidth + 32 : 400;
+    el.scrollBy({ left: dir * step, behavior: "smooth" });
+  };
   return (
     <div data-testid="home-page">
       {/* HERO */}
@@ -48,9 +57,15 @@ export default function HomePage() {
                   data-testid="hero-portrait"
                 />
               </div>
-              <div className="absolute -bottom-5 -left-5 hidden md:block bg-background border border-border rounded-md px-4 py-3 shadow-sm">
-                <div className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Now</div>
-                <div className="text-sm font-medium">Open to executive roles · remote</div>
+              <div className="absolute -bottom-5 -left-5 hidden md:flex bg-background border border-border rounded-md px-4 py-3 shadow-sm items-center gap-3" data-testid="hero-availability">
+                <span className="relative flex h-2.5 w-2.5">
+                  <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-ping" />
+                  <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
+                </span>
+                <div>
+                  <div className="text-[10px] uppercase tracking-[0.22em] text-muted-foreground">Now</div>
+                  <div className="text-sm font-medium">Open to executive roles · remote, hybrid, FT or PT</div>
+                </div>
               </div>
             </div>
           </div>
@@ -88,34 +103,76 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* FEATURED CASE STUDIES */}
-      <section className="container-x section-y border-t border-border">
-        <div className="flex items-end justify-between gap-6">
-          <div>
-            <div className="eyebrow">Selected work</div>
-            <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium">
-              Three growth puzzles. Three real outcomes.
-            </h2>
+      {/* FEATURED CASE STUDIES — Horizontal scroll */}
+      <section className="section-y border-t border-border">
+        <div className="container-x">
+          <div className="flex items-end justify-between gap-6">
+            <div>
+              <div className="eyebrow">Selected work</div>
+              <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium">
+                Growth puzzles. Real outcomes.
+              </h2>
+            </div>
+            <Link to="/work" className="hidden sm:inline-flex items-center gap-2 text-sm font-medium link-underline" data-testid="home-all-work-link">
+              All case studies <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
-          <Link to="/work" className="hidden sm:inline-flex items-center gap-2 text-sm font-medium link-underline" data-testid="home-all-work-link">
-            All case studies <ArrowRight className="h-4 w-4" />
-          </Link>
+
+          <div className="mt-10 flex items-center justify-between">
+            <div className="flex items-center gap-3">
+              <span className="inline-flex items-center justify-center rounded-full border border-border px-2.5 py-1 text-[11px] font-semibold tracking-wider" data-testid="work-count">
+                0{CASE_STUDIES.length} CASE STUDIES
+              </span>
+              <span className="text-xs uppercase tracking-[0.18em] text-muted-foreground hidden sm:inline">
+                Scroll horizontally — or use the arrows →
+              </span>
+            </div>
+            <div className="flex items-center gap-2">
+              <button
+                type="button"
+                onClick={() => scrollBy(-1)}
+                aria-label="Previous case"
+                data-testid="work-scroll-prev"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border hover:bg-foreground hover:text-background transition-colors"
+              >
+                <ArrowLeft className="h-4 w-4" />
+              </button>
+              <button
+                type="button"
+                onClick={() => scrollBy(1)}
+                aria-label="Next case"
+                data-testid="work-scroll-next"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border hover:bg-foreground hover:text-background transition-colors"
+              >
+                <ArrowRight className="h-4 w-4" />
+              </button>
+            </div>
+          </div>
         </div>
 
-        <div className="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {CASE_STUDIES.map((cs) => (
+        <div
+          ref={scrollRef}
+          data-testid="home-cases-scroller"
+          className="mt-8 flex gap-8 overflow-x-auto snap-x snap-mandatory scroll-smooth pb-6 pl-6 lg:pl-12 pr-6 lg:pr-12 no-scrollbar"
+          style={{ scrollPaddingLeft: "1.5rem" }}
+        >
+          {CASE_STUDIES.map((cs, idx) => (
             <Link
               key={cs.id}
               to={`/work/${cs.id}`}
+              data-card
               data-testid={`home-case-${cs.id}`}
-              className="group border border-border rounded-lg overflow-hidden bg-card hover:-translate-y-1 hover:shadow-md transition-all"
+              className="group snap-start shrink-0 w-[85%] sm:w-[55%] md:w-[40%] lg:w-[28%] border border-border rounded-lg overflow-hidden bg-card hover:-translate-y-1 hover:shadow-md transition-all"
             >
-              <div className="aspect-[5/4] overflow-hidden bg-muted">
+              <div className="aspect-[4/5] overflow-hidden bg-muted relative">
                 <img src={cs.cover} alt={cs.title} loading="lazy" className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                <div className="absolute top-4 left-4 inline-flex items-center bg-background/90 backdrop-blur px-2.5 py-1 rounded-full text-[11px] font-mono tracking-wider">
+                  CASE {String(idx + 1).padStart(2, "0")}
+                </div>
               </div>
               <div className="p-6">
                 <div className="text-xs uppercase tracking-[0.18em] text-muted-foreground">{cs.industry}</div>
-                <h3 className="mt-3 font-display text-xl tracking-tight font-medium">{cs.title}</h3>
+                <h3 className="mt-3 font-display text-xl tracking-tight font-medium leading-snug">{cs.title}</h3>
                 <div className="mt-4 flex items-center gap-2 text-sm font-medium">
                   Read the case <ArrowUpRight className="h-4 w-4" />
                 </div>

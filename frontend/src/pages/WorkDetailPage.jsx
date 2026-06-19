@@ -107,23 +107,47 @@ export default function WorkDetailPage() {
           ))}
         </div>
 
-        {/* Chart placeholder */}
+        {/* Evidence: actual screenshots/charts when provided, otherwise illustrative chart */}
         <div className="lg:col-span-12 mt-6">
-          <div className="rounded-lg border border-dashed border-border p-6 bg-muted/40">
-            <div className="eyebrow mb-4">Evidence · indexed growth (illustrative)</div>
-            <div className="h-40 flex items-end gap-3" aria-label="Growth chart placeholder">
-              {[42, 55, 60, 72, 85, 96, 112, 130, 148].map((v, i) => (
-                <div
-                  key={i}
-                  className="flex-1 bg-foreground/80 dark:bg-foreground rounded-t"
-                  style={{ height: `${v}%` }}
-                />
-              ))}
+          {cs.evidence && cs.evidence.length > 0 ? (
+            <div className="grid gap-6">
+              <div className="eyebrow">Evidence · proof from the work</div>
+              <div className={cs.evidence.length === 1
+                ? "grid grid-cols-1 gap-6"
+                : cs.evidence.length === 2
+                ? "grid md:grid-cols-2 gap-6"
+                : "grid md:grid-cols-2 lg:grid-cols-3 gap-6"}>
+                {cs.evidence.map((ev, i) => (
+                  <figure key={i} className="border border-border rounded-lg overflow-hidden bg-card" data-testid={`case-evidence-${i}`}>
+                    <div className="aspect-[4/3] overflow-hidden bg-muted">
+                      <img src={ev.src} alt={ev.caption || `Evidence ${i + 1}`} className="h-full w-full object-cover" loading="lazy" />
+                    </div>
+                    {ev.caption && (
+                      <figcaption className="p-4 text-sm text-muted-foreground border-t border-border">
+                        {ev.caption}
+                      </figcaption>
+                    )}
+                  </figure>
+                ))}
+              </div>
             </div>
-            <div className="mt-3 text-xs text-muted-foreground">
-              Quarterly index (Q1 baseline = 100). Replace with actual evidence chart or anonymised screenshot.
+          ) : (
+            <div className="rounded-lg border border-dashed border-border p-6 bg-muted/40">
+              <div className="eyebrow mb-4">Evidence · indexed growth (illustrative)</div>
+              <div className="h-40 flex items-end gap-3" aria-label="Growth chart placeholder">
+                {[42, 55, 60, 72, 85, 96, 112, 130, 148].map((v, i) => (
+                  <div
+                    key={i}
+                    className="flex-1 bg-foreground/80 dark:bg-foreground rounded-t"
+                    style={{ height: `${v}%` }}
+                  />
+                ))}
+              </div>
+              <div className="mt-3 text-xs text-muted-foreground">
+                Quarterly index (Q1 baseline = 100). Replace with actual evidence chart or anonymised screenshot.
+              </div>
             </div>
-          </div>
+          )}
         </div>
       </section>
 

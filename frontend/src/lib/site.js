@@ -8,7 +8,8 @@ export const SITE = {
   email: "jfirmansyah344@gmail.com",
   initials: "JF",
   description:
-    "Business Development & B2B sales guy. 10+ years solving growth puzzles across FMCG (Kapal Api), social enterprise (Du Anyam, Krealogi), employee wellness (Naluri, GorryWell), and HRTech (SEEK · Jobstreet). I get into the trenches, build the system, and walk out with the numbers.",
+    "Business Development & B2B sales guy. 10+ years solving growth puzzles across FMCG (Kapal Api), social enterprise (Du'Anyam, Krealogi), employee wellness (Naluri, GorryWell), and HRTech (SEEK · Jobstreet). I get into the trenches, build the system, and walk out with the numbers.",
+  availability: "Open to executive roles · remote, hybrid, full-time or part-time",
   social: [
     { label: "LinkedIn", href: "https://www.linkedin.com/in/juanfirmansyah1/", icon: "linkedin" },
     { label: "Instagram", href: "https://www.instagram.com/kepikiran.pas.malam/", icon: "instagram" },
@@ -42,113 +43,174 @@ export const HERO_HEADLINES = [
 ];
 
 export const HOME_METRICS = [
-  { value: "+70%", label: "Revenue growth led" },
-  { value: "+30%", label: "Sales lift, FMCG portfolio" },
-  { value: "50k+", label: "Units sold, new SKU launch" },
-  { value: "10+ yrs", label: "Cross-industry leadership" },
+  { value: "+70%", label: "Corporate revenue growth · Du'Anyam" },
+  { value: "+30%", label: "Sales lift in 6 months · Du'Anyam" },
+  { value: "50k+", label: "Units sold to corporate, hospitality & government" },
+  { value: "10+ yrs", label: "Cross-industry BD leadership" },
 ];
 
 export const INDUSTRIES = [
   "FMCG",
-  "Healthcare",
+  "HealthTech",
   "HRTech",
   "Social Enterprise",
-  "Professional Services",
+  "Employee Wellness",
 ];
 
 export const CASE_STUDIES = [
   {
     id: "jobstreet-seek-operations",
     title: "Scaling Operations & Performance at Jobstreet by SEEK",
-    industry: "HRTech · SEEK Group",
+    industry: "HRTech · SEEK",
     year: "2025 — 2026",
     cover:
       "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmclMjBtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzgxODA5NjYzfDA&ixlib=rb-4.1.0&q=85",
     snapshot: {
-      role: "Assistant Operations Manager",
-      scope:
-        "Orchestrating complex operational workflows and driving high-impact team performance in a high-growth environment.",
-      kpis: [
-        "Lead generation volume",
-        "End-to-end acquisition efficiency",
-        "Operational output per agent",
-      ],
+      role: "Assistant Operations Manager (promoted 3× in 12 months)",
+      scope: "30+ person team · Operations, Customer Success & Acquisition",
+      kpis: ["Lead generation volume", "Acquisition efficiency", "Output per agent"],
     },
     problem:
-      "The organization aimed to maintain aggressive growth targets in a highly competitive market. We encountered critical bottlenecks in lead conversion efficiency and identified significant variations in performance across acquisition channels, hindering our ability to scale effectively.",
+      "The organisation aimed to hit aggressive growth targets in a competitive market. We hit critical bottlenecks in lead conversion efficiency and saw heavy performance variance across acquisition channels — hard to scale.",
     approach:
-      "We pivoted from a reactive operational model to a proactive, data-driven acquisition strategy. The core of the transformation was leveraging process standardization and team specialization to eliminate operational friction and unlock latent capacity.",
+      "Pivoted from reactive operations to a proactive, data-driven acquisition system. The unlock was process standardisation + team specialisation to remove friction and free up latent capacity.",
     execution: [
-      "Pipeline Optimization — refined lead qualification and verification criteria to ensure higher-quality intake and minimize wasted effort.",
-      "Performance Rituals — established structured, data-backed coaching rhythms to lift individual agent productivity and close skill gaps in real time.",
-      "Cross-Functional Alignment — restructured team formations from data scraping to target acquisition, streamlining the customer journey and ensuring seamless hand-offs.",
+      "Pipeline Optimization — refined lead qualification & verification criteria for higher-quality intake and less wasted effort.",
+      "Performance Rituals — built structured, data-backed coaching cadences to lift individual agent output and close skill gaps in real time.",
+      "Cross-Functional Alignment — restructured team formations from data scraping to target acquisition, smoothing hand-offs across the journey.",
     ],
     results: [
-      { metric: "+61%", label: "Acquisition growth in a single month, via targeted outreach & qualification refinements" },
-      { metric: "+16.3%", label: "Productivity gain through better lead-to-agent ratios and optimized workflows" },
+      { metric: "+61%", label: "Acquisition growth in a single month from targeted outreach & qualification" },
+      { metric: "+16.3%", label: "Productivity gain through lead-to-agent ratio & workflow optimisation" },
+      { metric: "3×", label: "Internal promotions inside a 12-month contract" },
     ],
     takeaway:
-      "Sustainable, high-velocity growth is not accidental — it is the direct result of a performance-oriented culture anchored by rigorous, scalable operational processes and disciplined, data-backed decision-making.",
+      "Sustainable, high-velocity growth isn't an accident — it's a performance culture anchored by scalable processes and data-backed decisions.",
+    evidence: [],
   },
   {
-    id: "healthcare-gtm-launch",
-    title: "GTM launch for a healthcare platform",
-    industry: "Healthcare · B2B SaaS",
-    year: "2022",
+    id: "duanyam-b2b-scaling",
+    title: "Scaling a social enterprise B2B engine at Du'Anyam",
+    industry: "Social Enterprise · Du'Anyam",
+    year: "2018 — 2023",
+    cover:
+      "https://images.unsplash.com/photo-1483366774565-c783b9f70e2c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwxfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
+    snapshot: {
+      role: "BD Sales Officer → Coordinator → Manager → Account Specialist (promoted 3×)",
+      scope: "Team of 10 · Corporate, hospitality & government segments",
+      kpis: ["Corporate revenue", "Sales volume", "Number of corporate accounts"],
+    },
+    problem:
+      "Du'Anyam had product–market love and a powerful impact story, but the B2B engine was thin: corporate sales depended on hero deals, the team operated without KPIs, and outreach was inconsistent. To scale a social enterprise sustainably we had to professionalise commercial without diluting mission.",
+    approach:
+      "Built a proper B2B engine — defined ICPs (corporate, hospitality, government), formalised a HubSpot-led CRM motion, and ran prospecting through LinkedIn Sales Navigator. Stood up KPI-driven team management so output became repeatable, not heroic.",
+    execution: [
+      "Designed segmented outreach & nurture sequences for corporate gifting, hospitality, and government procurement.",
+      "Implemented HubSpot CRM + reporting cadence: weekly pipeline reviews, monthly forecast, quarterly QBR with leadership.",
+      "Led & developed a team of 10 with role clarity, scorecards, and 1:1 coaching rituals.",
+      "Built a partner playbook for repeat corporate clients — anniversary gifting, ESG sourcing, hospitality programs.",
+    ],
+    results: [
+      { metric: "+30%", label: "Sales increase within 6 months from targeted lead gen & corporate acquisition" },
+      { metric: "+70%", label: "Corporate transaction revenue growth via HubSpot + LinkedIn prospecting" },
+      { metric: "50k+", label: "Units sold to corporate, hospitality & government clients" },
+    ],
+    takeaway:
+      "Social enterprises don't scale on story alone — they scale when the commercial engine is as disciplined as a B2B SaaS team, with mission as the multiplier.",
+    evidence: [],
+  },
+  {
+    id: "naluri-enterprise-wellness",
+    title: "Building enterprise wellness partnerships at Naluri",
+    industry: "HealthTech · Naluri",
+    year: "2024 — 2025",
     cover:
       "https://images.unsplash.com/photo-1614595737476-42487331b8a1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
     snapshot: {
-      role: "Commercial Director (interim)",
-      scope: "Pre-revenue platform · 4 founding sellers · 3 clinical segments",
-      kpis: ["ARR", "Pipeline coverage", "Sales cycle"],
+      role: "Senior Business Development Associate",
+      scope: "Enterprise & mid-market HR/People segment",
+      kpis: ["Enterprise pipeline", "New partnerships signed", "Deal cycle"],
     },
     problem:
-      "A clinical software platform had product-market signal but no commercial discipline: undefined ICP, demo-led selling, no pricing model, and a 9-month average sales cycle that founders couldn't predict.",
+      "Naluri's clinical solution was strong but the enterprise narrative was still landing as 'a wellness app'. To convert HR & business leaders, the conversation had to move from product features to strategic business investment — measurable productivity, retention, healthcare cost.",
     approach:
-      "Anchored on a tight ICP (mid-size private hospitals, 80–250 beds), built a value-led pricing model with a per-bed anchor, and re-engineered the sales motion from demo-first to diagnostic-first with clinical champions.",
+      "Repositioned outreach from feature-based to consultative selling. Built relationships with HR + business leaders simultaneously, framed wellness as a P&L lever, and engineered a discovery process that surfaced the real cost of doing nothing.",
     execution: [
-      "Defined ICP, buying committee map, and 3 reference accounts for proof",
-      "Built outbound + clinical-events playbook with measurable stage gates",
-      "Hired and onboarded 4 enterprise AEs with a 30-60-90 ramp scorecard",
-      "Stood up RevOps: HubSpot, forecast cadence, weekly pipeline reviews",
+      "Rebuilt the discovery playbook — moved from product demo first to business diagnostic first.",
+      "Mapped the buying committee (CHRO, CFO, line-of-business heads) and tailored messaging to each.",
+      "Designed a partnership-grade proposal template that read like a strategic investment case, not a price list.",
+      "Ran joint webinars and ABM plays with marketing to warm up the top of funnel.",
     ],
     results: [
-      { metric: "+70%", label: "ARR growth in first 12 months" },
-      { metric: "−45%", label: "Average sales cycle (from 9 to ~5 months)" },
-      { metric: "3.4x", label: "Pipeline coverage by Q4" },
+      { metric: "Enterprise", label: "Strategic partnerships signed across HR-led & business-led buyers" },
+      { metric: "Solution-led", label: "Sales motion repositioned from product demo to consultative selling" },
+      { metric: "Cross-region", label: "Pipeline built across Indonesia & wider APAC accounts" },
     ],
     takeaway:
-      "In healthcare B2B, the fastest path to revenue is narrower targeting — not more demos.",
+      "Wellness sells when you stop selling wellness. The deals close when HR + Finance + the line of business all hear the same story in their own language.",
+    evidence: [],
   },
   {
-    id: "hrtech-channel-build",
-    title: "Building a partner channel for an HRTech scale-up",
-    industry: "HRTech · SaaS",
-    year: "2021",
+    id: "krealogi-prospecting-playbook",
+    title: "70% open-rate prospecting playbook at Krealogi",
+    industry: "MSME Enablement · Krealogi (by Du'Anyam)",
+    year: "2023 — 2024",
     cover:
       "https://images.unsplash.com/photo-1758518729685-f88df7890776?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzV8MHwxfHNlYXJjaHwzfHxidXNpbmVzcyUyMG1lZXRpbmclMjBtb2Rlcm4lMjBvZmZpY2V8ZW58MHx8fHwxNzgxODA5NjYzfDA&ixlib=rb-4.1.0&q=85",
     snapshot: {
-      role: "Head of Partnerships",
-      scope: "0 → 1 channel program · APAC region",
-      kpis: ["Partner-sourced ARR", "Active partners", "Win rate via partner"],
+      role: "Business Development Consultant (6-month contract)",
+      scope: "Regional SME/MSME outbound · WhatsApp + community channels",
+      kpis: ["Open rate", "Response rate", "Qualified pipeline"],
     },
     problem:
-      "Direct sales had hit a ceiling in mid-market. The company needed leverage without burning runway on more reps. Past partner attempts had failed because tiers, margins, and enablement were never formalised.",
+      "Krealogi served small Indonesian businesses — a segment where cold email and LinkedIn DMs barely move the needle. We needed a prospecting motion that respected the channel where SMEs actually live: WhatsApp and local community networks.",
     approach:
-      "Designed a three-tier partner program (Referral, Reseller, Strategic) with predictable economics, a 6-week certification path, and a co-sell motion with named AEs on each side.",
+      "Built a WhatsApp-first prospecting motion with hyper-personalised opening hooks, voice-note follow-ups, and a community-led nurture. Treated each message like a 1:1 conversation, not a campaign blast.",
     execution: [
-      "Built partner agreement, margin grid, and conflict-resolution policy",
-      "Recruited 24 partners across 5 markets in the first two quarters",
-      "Launched a partner portal with deal registration and battle cards",
-      "Ran monthly QBRs with the top 8 partners on a shared pipeline",
+      "Designed personalised first-touch templates referencing the prospect's product, region & community.",
+      "Ran voice-note + short-video follow-ups to humanise the outreach in a B2B-meets-B2C channel.",
+      "Layered targeted partnership outreach with regional business networks for warm intros.",
+      "Set up a lightweight tracker for open / reply / qualification rates to iterate weekly.",
     ],
     results: [
-      { metric: "32%", label: "Of new ARR sourced via partners within 9 months" },
-      { metric: "24", label: "Active certified partners across APAC" },
-      { metric: "+22%", label: "Win rate on partner-co-sold deals vs. direct" },
+      { metric: "70%", label: "WhatsApp open rate via personalised prospecting" },
+      { metric: "20%", label: "Response rate to first-touch outreach" },
+      { metric: "Regional", label: "Partnerships secured with multiple regional businesses" },
     ],
     takeaway:
-      "A channel only scales when the economics are predictable for the partner before they are predictable for you.",
+      "Channel-fit beats channel-volume every time. Meet the buyer where they already are, and personalisation will outperform automation.",
+    evidence: [],
+  },
+  {
+    id: "kapal-api-brand-campaign",
+    title: "+30% digital engagement on a heritage FMCG brand",
+    industry: "FMCG · PT Kapal Api Global",
+    year: "2016 — 2017",
+    cover:
+      "https://images.unsplash.com/photo-1614595737476-42487331b8a1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
+    snapshot: {
+      role: "Assistant Brand Manager",
+      scope: "Integrated brand campaigns · celebrity endorsement · activation",
+      kpis: ["Digital engagement", "Campaign reach", "Brand awareness"],
+    },
+    problem:
+      "A heritage FMCG brand inside Indonesia's largest coffee group needed to stay relevant to younger consumers without alienating its loyal base. Traditional ATL still worked — but digital engagement was flat and the campaign rhythm was slow.",
+    approach:
+      "Built an integrated brand calendar pairing celebrity-led activations with always-on digital. Treated each promotional initiative as a multi-channel story arc, not a one-off post.",
+    execution: [
+      "Planned & executed integrated campaigns across key consumer product categories.",
+      "Managed celebrity endorsement programs aligned with seasonal activation moments.",
+      "Coordinated trade & shopper marketing for in-store visibility tied to the digital narrative.",
+      "Set up basic engagement tracking so creative decisions started with data.",
+    ],
+    results: [
+      { metric: "+30%", label: "Digital engagement uplift through targeted marketing & comms" },
+      { metric: "Multi-bn IDR", label: "Sales objectives supported across the portfolio" },
+      { metric: "Hero brand", label: "Stronger awareness via celebrity-led activation" },
+    ],
+    takeaway:
+      "Big brands don't get younger by trying harder — they get younger by syncing the celebrity moment, the shelf moment, and the scroll moment.",
+    evidence: [],
   },
 ];
 
@@ -314,7 +376,7 @@ export const RECOMMENDATIONS = {
     },
     {
       name: "Azalea Ayuningtyas",
-      role: "Co-Founder & CEO at Du Anyam",
+      role: "Co-Founder & CEO at Du'Anyam",
       quote:
         "As our very first Business Development team that was promoted to managerial position, Juan has significantly contributed to building our B2B Corporate business segment. Despite limited resources, Juan showed his resilience and eagerness to take on challenges to grow together with our company. Juan is also willing to support initiatives outside his day-to-day task and has genuine passion in creating positive impact to the community.",
     },
@@ -337,8 +399,7 @@ export const RECOMMENDATIONS = {
     {
       name: "Soni Dharmawan",
       role: "Commercial Director for Indonesia at Naluri",
-      quote:
-        "Juan is an individual who is willing to go beyond normal process. Caring not only for the job itself but beyond.",
+      quote: "Juan is an individual who is willing to go beyond normal process. Caring not only for the job itself but beyond.",
     },
     {
       name: "Anthony Ryan Pantoni",
@@ -349,10 +410,94 @@ export const RECOMMENDATIONS = {
   ],
 };
 
+// Professional trajectory — STAR-style outlines per role
 export const TIMELINE = [
-  { year: "2025 — Now", role: "Business Development Specialist · Operations & Acquisition Lead", org: "GorryWell · Jobstreet by SEEK · Jobstreet Express (SEEK group), Jakarta" },
-  { year: "2024 — 2025", role: "Senior Business Development Associate", org: "Naluri — Employee Health & Wellness, Jakarta" },
-  { year: "2023 — 2024", role: "Business Development Consultant", org: "Krealogi (MSME enablement, by Du Anyam), Jakarta" },
-  { year: "2018 — 2023", role: "Business Development Officer → Coordinator → Manager → Specialist", org: "Du Anyam (Social Enterprise · Indonesia), Jakarta" },
-  { year: "2015 — 2017", role: "Sales & Marketing Trainee → Assistant Brand Manager", org: "PT Kapal Api Global (FMCG · Consumer Goods), Jakarta" },
+  {
+    year: "2026 — Now",
+    role: "Business Development Specialist",
+    org: "GorryWell · Employee Wellness (HealthTech)",
+    type: "Full-time",
+    star: [
+      "Situation — joined as the dedicated BD lead for a fast-growing employee wellness platform serving Indonesian enterprises.",
+      "Action — drove corporate partnership acquisition across enterprise & mid-market, designing customised wellness programs with cross-functional stakeholders.",
+      "Result — building a strategic sales pipeline that positions employee wellness as a P&L lever, not a perk.",
+    ],
+  },
+  {
+    year: "2025 — 2026",
+    role: "Assistant Operations Manager · Lead Acquisition Team Leader · Team Leader Customer Success · City Account Manager",
+    org: "SEEK · Jobstreet (HRTech)",
+    type: "Contract · 12 months · promoted 3×",
+    star: [
+      "Situation — high-growth HRTech operations needed scalable acquisition; performance varied wildly across channels.",
+      "Action — led a 30+ person team across operations, customer success and acquisition; rebuilt qualification, coaching rituals, and team formations.",
+      "Result — +61% acquisition growth in a single month, +16.3% productivity gain, and three promotions inside the same 12-month contract.",
+    ],
+  },
+  {
+    year: "2024 — 2025",
+    role: "Senior Business Development Associate",
+    org: "Naluri · Employee Health & Wellness (HealthTech)",
+    type: "Full-time",
+    star: [
+      "Situation — strong clinical product but enterprise narrative landed as 'a wellness app' — buying committees stalled.",
+      "Action — repositioned outreach to consultative selling; mapped HR + CFO + line-of-business buyers and tailored messaging to each.",
+      "Result — signed strategic partnerships across enterprise segments and warmed the funnel via joint marketing plays.",
+    ],
+  },
+  {
+    year: "2023 — 2024",
+    role: "Business Development Consultant",
+    org: "Krealogi (by Du'Anyam) · MSME Enablement",
+    type: "Contract · 6 months",
+    star: [
+      "Situation — MSME segment doesn't respond to cold email or LinkedIn — they live on WhatsApp & local community channels.",
+      "Action — built a hyper-personalised WhatsApp-first prospecting motion with voice notes, regional partnership outreach, and weekly tracking.",
+      "Result — 70% open rate, 20% response rate, and partnerships secured with multiple regional businesses.",
+    ],
+  },
+  {
+    year: "2021",
+    role: "Business Development Consultant",
+    org: "Spada Indonesia",
+    type: "Freelance",
+    star: [
+      "Situation — early-stage local business needed a sharper BD motion to convert interest into paying accounts.",
+      "Action — set ICP, built outreach scripts, and ran a short-cycle pipeline focused on the highest-fit segments.",
+      "Result — established a repeatable outreach pattern the internal team could continue after handover.",
+    ],
+  },
+  {
+    year: "2021",
+    role: "Digital Marketing Manager",
+    org: "Mukura Ceramics",
+    type: "Freelance",
+    star: [
+      "Situation — design-led ceramics brand with great product but inconsistent digital presence and unclear funnel.",
+      "Action — built the content calendar, ran paid + organic, and tightened the journey from discovery to inquiry.",
+      "Result — clearer brand voice and a measurable lift in qualified inbound leads.",
+    ],
+  },
+  {
+    year: "2018 — 2023",
+    role: "BD Sales Officer → Account Coordinator → Account Manager → Account Specialist",
+    org: "Du'Anyam · Social Enterprise (handicraft & lifestyle)",
+    type: "Full-time · 5 yrs 7 mo · promoted 3×",
+    star: [
+      "Situation — strong impact story, weak commercial system: hero deals, no KPIs, inconsistent outreach.",
+      "Action — built a B2B engine on HubSpot + LinkedIn Sales Navigator; led & coached a team of 10; defined ICPs for corporate, hospitality & government.",
+      "Result — +30% sales in 6 months, +70% corporate transaction revenue, 50k+ units sold to corporate, hospitality & government clients.",
+    ],
+  },
+  {
+    year: "2015 — 2017",
+    role: "Sales & Marketing Management Trainee → Assistant Brand Manager",
+    org: "PT Kapal Api Global · FMCG (Food & Beverage)",
+    type: "Full-time · 2 yrs 5 mo",
+    star: [
+      "Situation — heritage FMCG brand needed digital relevance with younger consumers without losing the loyal base.",
+      "Action — executed integrated brand campaigns, managed celebrity endorsement programs, and synced shopper marketing with digital narrative.",
+      "Result — +30% digital engagement, support of multi-billion rupiah sales objectives, stronger brand visibility.",
+    ],
+  },
 ];

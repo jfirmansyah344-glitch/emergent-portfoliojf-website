@@ -62,7 +62,13 @@ export default function AboutPage() {
             </div>
             <div className="border-t border-border pt-3">
               <div className="text-xs uppercase tracking-[0.18em] text-muted-foreground">Open to</div>
-              <div className="mt-1 font-medium">Executive roles · Advisory</div>
+              <div className="mt-1 flex items-center gap-2" data-testid="about-availability">
+                <span className="relative flex h-2 w-2">
+                  <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-75 animate-ping" />
+                  <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
+                </span>
+                <span className="font-medium text-sm">Exec roles · remote, hybrid, FT/PT</span>
+              </div>
             </div>
           </div>
         </div>
@@ -107,11 +113,28 @@ export default function AboutPage() {
           </div>
           <ol className="lg:col-span-8 grid gap-2">
             {TIMELINE.map((t) => (
-              <li key={t.year} className="grid md:grid-cols-12 gap-4 py-5 border-t border-border">
-                <div className="md:col-span-3 text-sm uppercase tracking-[0.18em] text-muted-foreground">{t.year}</div>
+              <li key={t.year + t.org} className="grid md:grid-cols-12 gap-6 py-7 border-t border-border">
+                <div className="md:col-span-3">
+                  <div className="text-sm uppercase tracking-[0.18em] text-muted-foreground">{t.year}</div>
+                  {t.type && (
+                    <div className="mt-2 inline-flex items-center text-[11px] font-mono uppercase tracking-wider px-2 py-1 rounded-full border border-border text-muted-foreground">
+                      {t.type}
+                    </div>
+                  )}
+                </div>
                 <div className="md:col-span-9">
-                  <div className="font-display text-xl tracking-tight font-medium">{t.role}</div>
+                  <div className="font-display text-xl tracking-tight font-medium leading-snug">{t.role}</div>
                   <div className="text-sm text-muted-foreground mt-1">{t.org}</div>
+                  {t.star && t.star.length > 0 && (
+                    <ul className="mt-4 grid gap-2">
+                      {t.star.map((line, i) => (
+                        <li key={i} className="text-sm text-foreground/80 leading-relaxed flex gap-3">
+                          <span className="text-muted-foreground select-none mt-1">·</span>
+                          <span>{line}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 </div>
               </li>
             ))}
