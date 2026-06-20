@@ -84,8 +84,8 @@ export const UI = {
       { en: "Real teams. Real numbers.", id: "Tim nyata. Angka nyata." },
     ],
     paragraph: {
-      en: "I'm Juan — a sales and business development leader with 10+ years building revenue teams and brand-marketing programs. I don't sell ideas; I build the engine that delivers them. Coffee shelves, social-enterprise corporate accounts, wellness partnerships, HRTech operations — same job, different industry.",
-      id: "Saya Juan — pemimpin sales dan business development dengan 10+ tahun membangun tim revenue dan program brand-marketing. Saya tidak menjual ide; saya membangun mesin yang menjalankannya. Dari rak kopi, akun korporasi social enterprise, kemitraan wellness, sampai operasional HRTech — pekerjaan yang sama, industri yang berbeda.",
+      en: "I'm Juan — a sales and business development leader with 10+ years building revenue teams and brand-marketing programs. I don't sell ideas; I build the engine that delivers them. FMCG biscuit & confectionery shelves, social-enterprise corporate accounts, wellness partnerships, HRTech operations — same job, different industry.",
+      id: "Saya Juan — pemimpin sales dan business development dengan 10+ tahun membangun tim revenue dan program brand-marketing. Saya tidak menjual ide; saya membangun mesin yang menjalankannya. Dari rak biskuit & permen FMCG, akun korporasi social enterprise, kemitraan wellness, sampai operasional HRTech — pekerjaan yang sama, industri yang berbeda.",
     },
     badge: {
       now: { en: "Now", id: "Saat ini" },
@@ -151,6 +151,8 @@ export const UI = {
       featured: { en: "Featured", id: "Pilihan" },
       videoIncluded: { en: "Video included", id: "Termasuk video" },
       watchTalk: { en: "Watch the companion talk", id: "Tonton video pendukungnya" },
+      filterAll: { en: "All topics", id: "Semua topik" },
+      filterEyebrow: { en: "Filter by core skill", id: "Filter berdasarkan kompetensi" },
     },
     recsHeader: {
       eyebrow: { en: "Recommendations", id: "Rekomendasi" },
@@ -170,6 +172,22 @@ export const UI = {
     aboutHowIWork: {
       eyebrow: { en: "How I work", id: "Cara kerja saya" },
       heading: { en: "Four things I won't compromise on.", id: "Empat hal yang tidak bisa saya kompromikan." },
+    },
+    coreSkills: {
+      eyebrow: { en: "Core skills", id: "Kompetensi inti" },
+      heading: { en: "What I bring to the table.", id: "Yang saya bawa ke meja kerja." },
+      sub: {
+        en: "Built and proven across 5 industries — from FMCG shelves to enterprise SaaS pipelines.",
+        id: "Dibangun dan terbukti di 5 industri — dari rak FMCG hingga pipeline SaaS enterprise.",
+      },
+    },
+    gallery: {
+      eyebrow: { en: "Speaking & Workshops", id: "Speaking & Workshop" },
+      heading: { en: "Selected stages, classrooms & panels.", id: "Beberapa panggung, kelas & panel." },
+      sub: {
+        en: "Workshops, training, seminars, webinars — moments where the playbook met the room.",
+        id: "Workshop, training, seminar, webinar — momen di mana playbook bertemu dengan ruangan.",
+      },
     },
     contactHeader: {
       eyebrow: { en: "Contact", id: "Kontak" },
@@ -508,22 +526,19 @@ export const CASE_STUDIES = [
   },
   {
     id: "kapal-api-brand-campaign",
-    title: {
-      en: "+30% digital engagement on a heritage FMCG brand",
-      id: "+30% engagement digital untuk brand FMCG heritage",
-    },
-    industry: { en: "FMCG · Brand Marketing · Kapal Api", id: "FMCG · Brand Marketing · Kapal Api" },
+    title: { en: "+30% digital engagement on heritage FMCG biscuit & confectionery brands", id: "+30% engagement digital untuk brand biskuit & permen FMCG heritage" },
+    industry: { en: "FMCG · Biscuit & Confectionery · Kapal Api", id: "FMCG · Biskuit & Permen · Kapal Api" },
     year: "2016 — 2017",
     cover:
       "https://images.unsplash.com/photo-1614595737476-42487331b8a1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwyfHxtaW5pbWFsaXN0JTIwbW9kZXJuJTIwYXJjaGl0ZWN0dXJlJTIwbGluZXN8ZW58MHx8fHwxNzgxODA5NjU0fDA&ixlib=rb-4.1.0&q=85",
     snapshot: {
-      role: { en: "Assistant Brand Manager", id: "Assistant Brand Manager" },
+      role: { en: "Assistant Brand Manager — Biscuit & Confectionery", id: "Assistant Brand Manager — Biskuit & Permen" },
       scope: { en: "Integrated brand campaigns · celebrity endorsement · activation", id: "Kampanye brand terintegrasi · celebrity endorsement · aktivasi" },
       kpis: { en: ["Digital engagement", "Campaign reach", "Brand awareness"], id: ["Engagement digital", "Jangkauan kampanye", "Brand awareness"] },
     },
     problem: {
-      en: "A heritage FMCG brand inside Indonesia's largest coffee group needed to stay relevant for younger consumers without losing its loyal base. ATL still worked — but digital engagement was flat and the campaign rhythm was slow.",
-      id: "Brand FMCG heritage di dalam grup kopi terbesar Indonesia perlu tetap relevan untuk konsumen muda tanpa kehilangan basis loyal-nya. ATL masih berfungsi — tapi engagement digital stagnan dan ritme kampanye lambat.",
+      en: "Heritage FMCG biscuit & confectionery brands inside Indonesia's largest consumer-goods group needed to stay relevant for younger consumers without losing the loyal base. ATL still worked — but digital engagement was flat and the campaign rhythm was slow.",
+      id: "Brand biskuit & permen heritage di dalam grup consumer goods terbesar Indonesia perlu tetap relevan untuk konsumen muda tanpa kehilangan basis loyal-nya. ATL masih berfungsi — tapi engagement digital stagnan dan ritme kampanye lambat.",
     },
     approach: {
       en: "Built an integrated brand calendar that paired celebrity-led activations with always-on digital. Treated every promotional moment as a multi-channel story arc — shelf, screen, scroll — not a one-off post.",
@@ -698,6 +713,7 @@ export const INSIGHTS = [
         "Ini latihan satu minggu yang saya jalankan: list 20 deal terakhir yang closed-won, beri skor di tiga sumbu (fit, kecepatan, ekspansi), lalu lihat kuartil teratas. Itu bukan aspirasi — itulah pelanggan nyata kamu.",
       ],
     },
+    skills: ["B2B Sales", "Business Development Strategy", "Consultative Selling"],
   },
   {
     id: "pricing-is-strategy",
@@ -725,6 +741,7 @@ export const INSIGHTS = [
         "Tiga pertanyaan untuk menguji model kamu: (1) Apa yang dihemat atau dihasilkan pembeli ketika produk kita bekerja? (2) Apakah harga kita hanya fraksi kecil dari hasil itu? (3) Bisakah kita jelaskan dalam satu kalimat ke CFO?",
       ],
     },
+    skills: ["Sales Pipeline Management", "Sales Target Achievement", "Strategic Brand Management"],
   },
   {
     id: "first-90-days",
@@ -754,6 +771,7 @@ export const INSIGHTS = [
         "Hari 61–90: kirim satu perubahan sistem yang terlihat dan satu perubahan orang yang terlihat. Tim mengamati untuk tahu apakah kamu operator beneran atau cuma strategist.",
       ],
     },
+    skills: ["Sales Team Leadership", "Operational Management", "Customer Success Leadership"],
   },
 ];
 
@@ -836,17 +854,19 @@ export const PRINCIPLES = [
 export const TIMELINE = [
   {
     year: "2026 — Now",
+    logo: null,
+    initials: "GW",
     role: { en: "Business Development Specialist", id: "Business Development Specialist" },
     org: { en: "GorryWell · Employee Wellness (HealthTech)", id: "GorryWell · Employee Wellness (HealthTech)" },
-    type: { en: "Full-time", id: "Full-time" },
+    type: { en: "Part-time · Individual Contributor", id: "Part-time · Individual Contributor" },
     star: {
       en: [
-        "Situation — joined as the dedicated BD lead for a fast-growing employee wellness platform serving Indonesian enterprises.",
-        "Action — drove corporate partnership acquisition across enterprise & mid-market, co-designing wellness programs with cross-functional teams.",
+        "Situation — joined as a dedicated BD contributor for a fast-growing employee wellness platform serving Indonesian enterprises.",
+        "Action — drive corporate partnership acquisition across enterprise & mid-market, co-designing wellness programs with cross-functional teams.",
         "Result — building a strategic sales pipeline that positions employee wellness as a P&L lever, not a perk.",
       ],
       id: [
-        "Situasi — bergabung sebagai BD lead untuk platform employee wellness yang tumbuh cepat melayani enterprise Indonesia.",
+        "Situasi — bergabung sebagai BD individual contributor untuk platform employee wellness yang tumbuh cepat melayani enterprise Indonesia.",
         "Aksi — mendorong akuisisi kemitraan korporasi di enterprise & mid-market, ikut merancang program wellness bersama tim cross-functional.",
         "Hasil — membangun pipeline sales strategis yang memposisikan employee wellness sebagai pengungkit P&L, bukan sekadar fasilitas.",
       ],
@@ -854,6 +874,8 @@ export const TIMELINE = [
   },
   {
     year: "2025 — 2026",
+    logo: "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/rc200f2y_seek%20logo.png",
+    initials: "S",
     role: {
       en: "Assistant Operations Manager · Lead Acquisition Team Leader · Team Leader Customer Success · City Account Manager",
       id: "Assistant Operations Manager · Lead Acquisition Team Leader · Team Leader Customer Success · City Account Manager",
@@ -875,6 +897,8 @@ export const TIMELINE = [
   },
   {
     year: "2024 — 2025",
+    logo: "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/t0uuco3k_logo%20naluri.png",
+    initials: "N",
     role: { en: "Senior Business Development Associate", id: "Senior Business Development Associate" },
     org: { en: "Naluri · Employee Health & Wellness (HealthTech)", id: "Naluri · Employee Health & Wellness (HealthTech)" },
     type: { en: "Full-time", id: "Full-time" },
@@ -893,7 +917,9 @@ export const TIMELINE = [
   },
   {
     year: "2023 — 2024",
-    role: { en: "Business Development Consultant", id: "Business Development Consultant" },
+    logo: "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/y211gdyc_logo%20krealogi.png",
+    initials: "K",
+    role: { en: "Business Consultant", id: "Business Consultant" },
     org: { en: "Krealogi (by Du'Anyam) · MSME Enablement", id: "Krealogi (oleh Du'Anyam) · Pemberdayaan UMKM" },
     type: { en: "Contract · 6 months", id: "Kontrak · 6 bulan" },
     star: {
@@ -911,6 +937,8 @@ export const TIMELINE = [
   },
   {
     year: "2021",
+    logo: "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/q8fu07s6_logistic%20spada%20logo.jpeg",
+    initials: "SP",
     role: { en: "Business Development Consultant", id: "Business Development Consultant" },
     org: { en: "Spada Indonesia", id: "Spada Indonesia" },
     type: { en: "Freelance", id: "Freelance" },
@@ -929,6 +957,8 @@ export const TIMELINE = [
   },
   {
     year: "2021",
+    logo: null,
+    initials: "MC",
     role: { en: "Digital Marketing Manager", id: "Digital Marketing Manager" },
     org: { en: "Mukura Ceramics · Brand & Lifestyle", id: "Mukura Ceramics · Brand & Lifestyle" },
     type: { en: "Freelance", id: "Freelance" },
@@ -947,6 +977,8 @@ export const TIMELINE = [
   },
   {
     year: "2018 — 2023",
+    logo: "https://customer-assets.emergentagent.com/job_revenue-leader/artifacts/a3xm5bmg_du%20anyam%20logo.jpeg",
+    initials: "DA",
     role: {
       en: "BD Sales Officer → Account Coordinator → Account Manager → Account Specialist",
       id: "BD Sales Officer → Account Coordinator → Account Manager → Account Specialist",
@@ -968,21 +1000,23 @@ export const TIMELINE = [
   },
   {
     year: "2015 — 2017",
+    logo: null,
+    initials: "KA",
     role: {
-      en: "Sales & Marketing Management Trainee → Assistant Brand Manager",
-      id: "Sales & Marketing Management Trainee → Assistant Brand Manager",
+      en: "Sales & Marketing Management Trainee → Assistant Brand Manager (Biscuit & Confectionery)",
+      id: "Sales & Marketing Management Trainee → Assistant Brand Manager (Biskuit & Permen)",
     },
-    org: { en: "PT Kapal Api Global · FMCG (Brand Marketing)", id: "PT Kapal Api Global · FMCG (Brand Marketing)" },
+    org: { en: "PT Kapal Api Global · FMCG · Biscuit & Confectionery", id: "PT Kapal Api Global · FMCG · Biskuit & Permen" },
     type: { en: "Full-time · 2 yrs 5 mo · brand-marketing foundation", id: "Full-time · 2 thn 5 bln · fondasi brand-marketing" },
     star: {
       en: [
-        "Situation — heritage FMCG brand needed digital relevance with younger consumers without losing the loyal base.",
-        "Action — executed integrated brand campaigns, managed celebrity endorsement programs, and synced shopper marketing with the digital narrative.",
+        "Situation — heritage FMCG group needed digital relevance for its biscuit and confectionery brands with younger consumers without losing the loyal base.",
+        "Action — executed integrated brand campaigns for biscuit & candy categories, managed celebrity endorsement programs, and synced shopper marketing with the digital narrative.",
         "Result — +30% digital engagement, support of multi-billion rupiah sales objectives, stronger brand visibility on shelf and screen.",
       ],
       id: [
-        "Situasi — brand FMCG heritage perlu relevansi digital ke konsumen muda tanpa kehilangan basis loyal.",
-        "Aksi — mengeksekusi kampanye brand terintegrasi, mengelola program celebrity endorsement, dan menyinkronkan shopper marketing dengan narasi digital.",
+        "Situasi — grup FMCG heritage perlu relevansi digital untuk brand biskuit & permen ke konsumen muda tanpa kehilangan basis loyal.",
+        "Aksi — mengeksekusi kampanye brand terintegrasi untuk kategori biskuit & permen, mengelola program celebrity endorsement, dan menyinkronkan shopper marketing dengan narasi digital.",
         "Hasil — +30% engagement digital, mendukung target sales miliar rupiah, visibilitas brand lebih kuat di rak dan layar.",
       ],
     },
@@ -1002,3 +1036,71 @@ export const ABOUT_NARRATIVE = {
     "Benang merahnya selalu sama: tajam pada hasil, manusiawi pada prosesnya. Lebih sedikit playbook korporat yang kaku. Lebih banyak langkah nyata yang dieksekusi. Kalau partner seperti itu yang kamu cari, kemungkinan besar kita cocok.",
   ],
 };
+
+// ───────────────────────────────────────────────────────────────────
+// CORE SKILLS — grouped by domain
+// ───────────────────────────────────────────────────────────────────
+export const CORE_SKILLS = [
+  {
+    group: { en: "B2B Sales & Business Development", id: "B2B Sales & Business Development" },
+    items: [
+      "B2B Sales",
+      "Business Development Strategy",
+      "Partnership Management",
+      "Sales Pipeline Management",
+      "Strategic Networking",
+      "Consultative Selling",
+      "Sales Target Achievement",
+    ],
+  },
+  {
+    group: { en: "Market & Territory Growth", id: "Pertumbuhan Pasar & Wilayah" },
+    items: [
+      "Market Expansion",
+      "Territory Management",
+      "Strategic Regional Development",
+      "Offline Sales Execution",
+      "Mission Driven Sales",
+      "Social Impact Driven Sales",
+    ],
+  },
+  {
+    group: { en: "Account, Retention & CS", id: "Account, Retensi & CS" },
+    items: [
+      "Account Management",
+      "Client Retention",
+      "Retention Strategy",
+      "Customer Success Leadership",
+      "Churn Analysis",
+    ],
+  },
+  {
+    group: { en: "Leadership & Operations", id: "Kepemimpinan & Operasional" },
+    items: ["Sales Team Leadership", "Operational Management"],
+  },
+  {
+    group: { en: "Brand Marketing", id: "Brand Marketing" },
+    items: [
+      "Strategic Brand Management",
+      "Digital Activation Strategy",
+      "Seasonal Product Development",
+      "POSM Management Lifecycle",
+    ],
+  },
+];
+
+// Flat list of all core-skill labels — used as filter facets on Insights page
+export const ALL_SKILL_TAGS = CORE_SKILLS.flatMap((g) => g.items);
+
+// ───────────────────────────────────────────────────────────────────
+// GALLERY — speaking, workshops, training, seminars, webinars
+// User will swap with real photos later; placeholders for now.
+// ───────────────────────────────────────────────────────────────────
+export const GALLERY = [
+  { src: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1200&q=80", caption: { en: "Workshop — placeholder", id: "Workshop — placeholder" } },
+  { src: "https://images.unsplash.com/photo-1517048676732-d65bc937f952?w=1200&q=80", caption: { en: "Seminar — placeholder", id: "Seminar — placeholder" } },
+  { src: "https://images.unsplash.com/photo-1591115765373-5207764f72e7?w=1200&q=80", caption: { en: "Panel — placeholder", id: "Panel — placeholder" } },
+  { src: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=1200&q=80", caption: { en: "Webinar — placeholder", id: "Webinar — placeholder" } },
+  { src: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=80", caption: { en: "Training — placeholder", id: "Training — placeholder" } },
+  { src: "https://images.unsplash.com/photo-1559223607-a43c990c692c?w=1200&q=80", caption: { en: "Keynote — placeholder", id: "Keynote — placeholder" } },
+];

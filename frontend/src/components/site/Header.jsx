@@ -51,6 +51,9 @@ export default function Header() {
         <div className="flex items-center gap-2 lg:gap-3">
           <LanguageSwitcher />
           <ThemeToggle />
+          <Button asChild variant="outline" size="sm" data-testid="header-resume-cta" className="hidden lg:inline-flex rounded-full px-4">
+            <a href={SITE.resumeUrl} target="_blank" rel="noopener noreferrer">{t(UI.cta.downloadResume)}</a>
+          </Button>
           <Button asChild size="sm" data-testid="header-hire-cta" className="hidden md:inline-flex rounded-full px-5">
             <Link to="/contact">{t(UI.cta.hire)}</Link>
           </Button>
@@ -85,6 +88,9 @@ export default function Header() {
             ))}
             <Button asChild className="mt-3 w-full rounded-full" data-testid="mobile-hire-cta">
               <Link to="/contact" onClick={() => setOpen(false)}>{t(UI.cta.hire)}</Link>
+            </Button>
+            <Button asChild variant="outline" className="w-full rounded-full" data-testid="mobile-resume-cta">
+              <a href={SITE.resumeUrl} target="_blank" rel="noopener noreferrer" onClick={() => setOpen(false)}>{t(UI.cta.downloadResume)}</a>
             </Button>
           </div>
         </div>

@@ -1,7 +1,7 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { SERVICES, PRODUCTS, UI } from "@/lib/site";
+import { SERVICES, PRODUCTS, UI, GALLERY } from "@/lib/site";
 import { useT } from "@/components/site/LanguageProvider";
 
 export default function ExpertisePage() {
@@ -72,6 +72,29 @@ export default function ExpertisePage() {
                 </Button>
               </div>
             </div>
+          ))}
+        </div>
+      </section>
+
+      {/* SPEAKING GALLERY */}
+      <section className="mt-24 border-t border-border pt-16" data-testid="speaking-gallery">
+        <div className="grid lg:grid-cols-12 gap-10 items-end">
+          <div className="lg:col-span-8">
+            <div className="eyebrow">{t(UI.sections.gallery.eyebrow)}</div>
+            <h2 className="mt-4 font-display text-3xl sm:text-4xl lg:text-5xl tracking-tight font-medium text-balance">
+              {t(UI.sections.gallery.heading)}
+            </h2>
+          </div>
+          <p className="lg:col-span-4 text-muted-foreground text-sm">{t(UI.sections.gallery.sub)}</p>
+        </div>
+        <div className="mt-12 grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
+          {GALLERY.map((g, i) => (
+            <figure key={i} className="group border border-border rounded-lg overflow-hidden bg-card" data-testid={`gallery-item-${i}`}>
+              <div className="aspect-[4/3] overflow-hidden bg-muted">
+                <img src={g.src} alt={t(g.caption) || `Gallery ${i + 1}`} loading="lazy" className="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500" />
+              </div>
+              <figcaption className="p-3 text-xs text-muted-foreground border-t border-border">{t(g.caption)}</figcaption>
+            </figure>
           ))}
         </div>
       </section>

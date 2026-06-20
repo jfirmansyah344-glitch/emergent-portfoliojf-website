@@ -54,13 +54,22 @@ export default function WorkPage() {
           <ol className="lg:col-span-8 grid gap-2" data-testid="work-timeline">
             {TIMELINE.map((tl, i) => (
               <li key={tl.year + i} className="grid md:grid-cols-12 gap-6 py-7 border-t border-border">
-                <div className="md:col-span-3">
-                  <div className="text-sm uppercase tracking-[0.18em] text-muted-foreground">{tl.year}</div>
-                  {tl.type && (
-                    <div className="mt-2 inline-flex items-center text-[11px] font-mono uppercase tracking-wider px-2 py-1 rounded-full border border-border text-muted-foreground">
-                      {t(tl.type)}
-                    </div>
-                  )}
+                <div className="md:col-span-3 flex md:flex-col gap-3 md:gap-2">
+                  <div className="shrink-0 inline-flex h-12 w-12 items-center justify-center rounded-full border border-border bg-card overflow-hidden">
+                    {tl.logo ? (
+                      <img src={tl.logo} alt="" loading="lazy" className="h-full w-full object-contain p-1.5" />
+                    ) : (
+                      <span className="text-xs font-mono font-semibold tracking-wider text-muted-foreground">{tl.initials || "—"}</span>
+                    )}
+                  </div>
+                  <div>
+                    <div className="text-sm uppercase tracking-[0.18em] text-muted-foreground">{tl.year}</div>
+                    {tl.type && (
+                      <div className="mt-2 inline-flex items-center text-[11px] font-mono uppercase tracking-wider px-2 py-1 rounded-full border border-border text-muted-foreground">
+                        {t(tl.type)}
+                      </div>
+                    )}
+                  </div>
                 </div>
                 <div className="md:col-span-9">
                   <div className="font-display text-xl tracking-tight font-medium leading-snug">{t(tl.role)}</div>
