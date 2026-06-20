@@ -1,14 +1,16 @@
 import { useState } from "react";
-import { NavLink, Link, useLocation } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 import { Menu, X } from "lucide-react";
-import { NAV, SITE } from "@/lib/site";
+import { NAV, SITE, UI } from "@/lib/site";
+import { useT } from "./LanguageProvider";
 import ThemeToggle from "./ThemeToggle";
+import LanguageSwitcher from "./LanguageSwitcher";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
-  const location = useLocation();
+  const { t } = useT();
 
   return (
     <header
@@ -32,7 +34,7 @@ export default function Header() {
             <NavLink
               key={item.to}
               to={item.to}
-              data-testid={`nav-link-${item.label.toLowerCase()}`}
+              data-testid={`nav-link-${item.key}`}
               end={item.to === "/"}
               className={({ isActive }) =>
                 cn(
@@ -41,20 +43,16 @@ export default function Header() {
                 )
               }
             >
-              {item.label}
+              {t(UI.nav[item.key])}
             </NavLink>
           ))}
         </nav>
 
         <div className="flex items-center gap-2 lg:gap-3">
+          <LanguageSwitcher />
           <ThemeToggle />
-          <Button
-            asChild
-            size="sm"
-            data-testid="header-hire-cta"
-            className="hidden md:inline-flex rounded-full px-5"
-          >
-            <Link to="/contact">Hire Juan</Link>
+          <Button asChild size="sm" data-testid="header-hire-cta" className="hidden md:inline-flex rounded-full px-5">
+            <Link to="/contact">{t(UI.cta.hire)}</Link>
           </Button>
           <button
             type="button"
@@ -77,19 +75,16 @@ export default function Header() {
                 to={item.to}
                 end={item.to === "/"}
                 onClick={() => setOpen(false)}
-                data-testid={`mobile-nav-link-${item.label.toLowerCase()}`}
+                data-testid={`mobile-nav-link-${item.key}`}
                 className={({ isActive }) =>
-                  cn(
-                    "py-3 text-base font-medium",
-                    isActive ? "text-foreground" : "text-muted-foreground"
-                  )
+                  cn("py-3 text-base font-medium", isActive ? "text-foreground" : "text-muted-foreground")
                 }
               >
-                {item.label}
+                {t(UI.nav[item.key])}
               </NavLink>
             ))}
             <Button asChild className="mt-3 w-full rounded-full" data-testid="mobile-hire-cta">
-              <Link to="/contact" onClick={() => setOpen(false)}>Hire Juan</Link>
+              <Link to="/contact" onClick={() => setOpen(false)}>{t(UI.cta.hire)}</Link>
             </Button>
           </div>
         </div>
